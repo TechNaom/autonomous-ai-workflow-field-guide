@@ -1,3 +1,8 @@
+<a href="https://github.com/TechNaom"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/brand/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/brand/logo-light.svg" alt="TechNaom AI R&amp;D Lab" height="44">
+</picture></a>
+
 # Shipping an Autonomous AI Workflow to Production: A Field Guide
 
 **How a self-running LinkedIn content system finds the day's AI news, writes a post, checks it and publishes it every day, with no servers, a $10/month hard budget enforced in code, and full observability.**
