@@ -6,6 +6,14 @@ This guide documents the strategies and architecture behind a system that has ru
 
 ---
 
+## How to use this guide
+
+This is a guide to read, so there is nothing to install.
+
+- **Have 5 minutes?** Read [Five ideas worth taking away](#five-ideas-worth-taking-away) and look at the diagram.
+- **Building something similar?** Read the chapters in order, starting with the [system overview](docs/01-system-overview.md).
+- **Have one problem to solve?** Go straight to [reliability](docs/03-reliability.md), [cost](docs/05-cost-engineering.md) or [security](docs/07-security.md).
+
 ## At a glance
 
 | | |
